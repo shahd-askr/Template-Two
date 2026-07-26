@@ -901,60 +901,6 @@ header nav .icon i{
 }
 /*End Pricing*/
 
-
-
-/*
-
-
-
-
-
-
-.subscribe form input[type="email"] {
-  border: 1px solid white;
-  border-right: none;
-  background: none;
-  padding: 20px 20px 20px 60px;
-  caret-color: var(--main-color);
-  width: calc(100% - 130px);
-}
-.subscribe form input[type="submit"] {
-  width: 130px;
-  background-color: var(--main-color);
-  color: white;
-  padding: 10px 20px;
-  border: 1px solid white;
-  border-left: none;
-  text-transform: uppercase;
-}
-
-.subscribe form ::placeholder {
-  color: white;
-}
-.subscribe p {
-  line-height: 2;
-  margin-left: 50px;
-}
-@media (max-width: 991px) {
-  .subscribe p {
-    margin: 30px 0 0;
-  }
-}
-/* End Subs
-*/
-
-
-
-
-
-
-
-
-
-
-
-
-
 /*Start Subscribe*/
 .subscribe{
     padding-top: var(--main-padding);
